@@ -1,0 +1,25 @@
+Month,Client,Received,Pending,Date,Type,Tasks,Notes
+2026-01,Northwind Coffee,2200,0,2026-01-18,Branding,4,Spring packaging refresh
+2026-01,BlueSky Dental,1450,0,2026-01-24,Web,3,Appointment landing page
+2026-02,Velo Fitness,1900,0,2026-02-19,Digital,5,Social launch kit
+2026-02,Oak & Pine Bakery,1250,0,2026-02-26,Print,4,Menu board & table tents
+2026-03,Northwind Coffee,2600,0,2026-03-21,Packaging,6,Roast pouch series
+2026-03,Summit Legal,1800,0,2026-03-27,Web,3,Practice area microsite
+2026-04,BlueSky Dental,2100,0,2026-04-20,Print,5,Patient welcome kit
+2026-04,Harbor Architects,2950,0,2026-04-28,Web,4,Portfolio showcase site
+2026-05,Northwind Coffee,2400,0,2026-05-19,Digital,6,Cold brew summer campaign
+2026-05,Velo Fitness,2250,0,2026-05-26,Branding,5,Studio signage & app icons
+2026-06,Oak & Pine Bakery,1750,0,2026-06-22,Packaging,4,Pastry box stickers
+2026-06,Summit Legal,2400,0,2026-06-29,Digital,4,Annual report layout
+2026-07,Northwind Coffee,2850,0,2026-07-21,Packaging,7,Holiday tin concepts
+2026-07,Harbor Architects,3100,0,2026-07-29,Web,5,Project case studies
+2026-08,BlueSky Dental,1950,0,2026-08-18,Digital,4,Back-to-school checkup ads
+2026-08,Velo Fitness,2600,0,2026-08-27,Print,6,Fall challenge posters
+2026-09,Oak & Pine Bakery,2100,0,2026-09-20,Print,5,Autumn seasonal catalog
+2026-09,Summit Legal,2550,0,2026-09-28,Web,4,Partner bio pages
+2026-10,Northwind Coffee,3400,0,2026-10-22,Branding,8,Holiday blend campaign
+2026-10,Harbor Architects,2700,0,2026-10-30,Print,4,Trade exhibition panels
+2026-11,Velo Fitness,3100,0,2026-11-21,Digital,7,Black Friday promo kit
+2026-11,BlueSky Dental,2300,0,2026-11-27,Web,5,Insurance FAQ portal
+2026-12,Northwind Coffee,2900,1200,2026-12-05,Packaging,7,Gift box sleeve print run
+2026-12,Harbor Architects,2400,950,,Digital,4,Year-in-review deck (awaiting final sign-off)
