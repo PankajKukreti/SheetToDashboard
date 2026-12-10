@@ -2,7 +2,7 @@
 
 Turn any **3-column Google Sheet** into a private, interactive dashboard for **Freelance Income**, **Daily Household Expenses (Groceries, Food, Utilities)**, or **Habit & Productivity Tracking** — with **zero database**, **zero Drive permissions**, **one-click Hide Numbers**, and **Password-Protected PDFs**.
 
-> **[Try the Live Interactive Demo](./index.html)** *(Enable GitHub Pages on your fork — switch live between Freelance, Daily Expense, and Habit modes!)*
+> **[Try the Live Interactive Demo](https://pankajkukreti.github.io/SheetToDashboard/)** *(Enable GitHub Pages on your fork — switch live between Freelance, Daily Expense, and Habit modes!)*
 >
 > Looking to search Google Drive folders & see Drive storage sizes? Check out our companion project: **SheetToSearch**.
 
